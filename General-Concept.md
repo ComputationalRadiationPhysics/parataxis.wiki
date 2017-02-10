@@ -8,7 +8,7 @@ ParaTAXIS consists of 3 parts.
 ***
 
 ### 1. Laser Initialization
-- 1 "Layer" of threads initializes laser photons during each time step
+- 1 "layer" of threads initializes laser photons during each time step
 - group of 5 functors sets photon properties
     - direction (vector normalized to 1)
     - phase (omega * t MOD phi)   
