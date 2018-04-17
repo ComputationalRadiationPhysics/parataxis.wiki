@@ -5,22 +5,15 @@ Requirements
 -------------
 
 1. Clone or download the [ParaTAXIS repository](https://github.com/ComputationalRadiationPhysics/parataxis)
-
 `git clone git@github.com:ComputationalRadiationPhysics/parataxis.git`
-
 This will create a directory parataxis
 2. Clone or download the [PIConGPU repository](https://github.com/ComputationalRadiationPhysics/picongpu)
-
 `git clone git@github.com:ComputationalRadiationPhysics/picongpu.git`
-
 This will create a directory picongpu
 3. ParaTAXIS is based on the particle-mesh method library **libPMacc** which is included in PIConGPU.
 Therefore (for now) a certain commit has to be checked out for ParaTAXIS to work.   
-
 `cd picongpu`
-
 `git checkout 7063b89279191e082cfb425313e0f205e21f1eb9`
-
 git checkout will check it out and generate an output with the suggestion to create a new branch. Ignore it.
 4. The following list of modules / additional software is needed.
     * mpfr/3.1.2
