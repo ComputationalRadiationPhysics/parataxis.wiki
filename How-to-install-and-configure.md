@@ -4,8 +4,8 @@ ParaTAXIS Install Guide
 Requirements
 -------------
 
-1. Clone or download the [ParaTAXIS repository](https://github.com/ComputationalRadiationPhysics/parataxis)
-`git clone git@github.com:ComputationalRadiationPhysics/parataxis.git`
+1. Clone or download the [ParaTAXIS repository](https://github.com/ComputationalRadiationPhysics/parataxis)   
+`git clone git@github.com:ComputationalRadiationPhysics/parataxis.git`   
 This will create a directory parataxis
 2. Clone or download the [PIConGPU repository](https://github.com/ComputationalRadiationPhysics/picongpu)
 `git clone git@github.com:ComputationalRadiationPhysics/picongpu.git`
